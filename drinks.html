@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Drinks menu page for Marks at the Park in Wuse II, Abuja." />
+    <title>Drinks | Marks at the Park</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span>Drinks</span>
+    </div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="Marks at the Park home">
+        <span class="brand-symbol">M</span>
+        <span>Marks at the Park</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="menu.html">Food</a>
+        <a class="is-active" href="drinks.html">Drinks</a>
+        <a href="index.html#experiences">Experiences</a>
+        <a href="reserve.html">Reserve</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation" data-mobile-nav>
+      <a href="menu.html">Food</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="index.html#experiences">Experiences</a>
+      <a href="reserve.html">Reserve</a>
+    </nav>
+
+    <main>
+      <section class="page-hero drinks-hero" aria-labelledby="drinks-page-title">
+        <div class="page-hero-bg" data-parallax></div>
+        <div class="hero-shade"></div>
+        <div class="page-hero-inner">
+          <p class="eyebrow hero-line">Bar</p>
+          <h1 id="drinks-page-title" class="hero-title hero-line">Drinks</h1>
+          <p class="hero-tag hero-line">Cocktails, wine, champagne, and terrace-ready pours.</p>
+        </div>
+      </section>
+
+      <section class="catalog section-pad" aria-labelledby="drinks-catalog-title">
+        <div class="section-intro reveal">
+          <p class="eyebrow">Drink items</p>
+          <h2 id="drinks-catalog-title">A polished bar menu for every table mood.</h2>
+        </div>
+
+        <nav class="menu-switch reveal" aria-label="Menu selector">
+          <a href="menu.html">Food</a>
+          <a class="is-active" href="drinks.html" aria-current="page">Drinks</a>
+        </nav>
+
+        <div class="filter-bar reveal" aria-label="Drink categories">
+          <button class="filter-pill is-active" type="button" data-menu-filter="all">All</button>
+          <button class="filter-pill" type="button" data-menu-filter="mocktail">Mocktails</button>
+          <button class="filter-pill" type="button" data-menu-filter="cocktail">Cocktails</button>
+          <button class="filter-pill" type="button" data-menu-filter="spirit">Spirits</button>
+          <button class="filter-pill" type="button" data-menu-filter="wine">Wine</button>
+        </div>
+
+        <div class="menu-board">
+          <section class="menu-category reveal" data-menu-category="mocktail">
+            <h3>Signature Mocktails</h3>
+            <div class="price-list">
+              <p><span>Marks Fresh</span><strong>14</strong></p>
+              <p><span>Angry Bird</span><strong>14</strong></p>
+              <p><span>Barberries</span><strong>14</strong></p>
+              <p><span>Virgin Cuban Mojito</span><strong>11</strong></p>
+              <p><span>Virgin Colada</span><strong>13</strong></p>
+              <p><span>Passion Singapore</span><strong>14</strong></p>
+              <p><span>Lychee Coconut Cooler</span><strong>14</strong></p>
+              <p><span>Hibiscus Fizz</span><strong>14</strong></p>
+              <p><span>Lavender Smash</span><strong>15</strong></p>
+              <p><span>Pop Corn Paradise</span><strong>14</strong></p>
+              <p><span>Matcha Spritz</span><strong>15</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="cocktail">
+            <h3>Signature Cocktails</h3>
+            <div class="price-list">
+              <p><span>Marks Sangria</span><strong>15</strong></p>
+              <p><span>Sangria Pitcher</span><strong>45</strong></p>
+              <p><span>Marks Passion</span><strong>14</strong></p>
+              <p><span>Tokyo Thai</span><strong>17</strong></p>
+              <p><span>Chinese Fizz</span><strong>14</strong></p>
+              <p><span>Mark's Arita</span><strong>15</strong></p>
+              <p><span>Be Her</span><strong>14</strong></p>
+              <p><span>Cobra's Fang</span><strong>16</strong></p>
+              <p><span>Moment in Japan</span><strong>19</strong></p>
+              <p><span>Smokey Sea</span><strong>17</strong></p>
+              <p><span>Cha Cha</span><strong>16</strong></p>
+              <p><span>Marks Spritz</span><strong>14</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="cocktail">
+            <h3>Old Time Favourites</h3>
+            <div class="price-list">
+              <p><span>Mai Tai</span><strong>14</strong></p>
+              <p><span>Long Island Iced Tea</span><strong>13</strong></p>
+              <p><span>Old Fashioned</span><strong>13</strong></p>
+              <p><span>Pina Colada</span><strong>13</strong></p>
+              <p><span>Margarita</span><strong>13</strong></p>
+              <p><span>Strawberry Margarita</span><strong>14</strong></p>
+              <p><span>Porn Star Martini</span><strong>13</strong></p>
+              <p><span>Strawberry Daiquiri</span><strong>13</strong></p>
+              <p><span>Gin Basil Smash</span><strong>14</strong></p>
+              <p><span>Whiskey Sour</span><strong>14</strong></p>
+              <p><span>Moscow Mule</span><strong>13</strong></p>
+              <p><span>Cuban Mojito</span><strong>13</strong></p>
+              <p><span>Negroni</span><strong>13</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="mocktail">
+            <h3>Juices, Softs &amp; Coffee</h3>
+            <div class="price-list">
+              <p><span>Fresh Juice</span><strong>9</strong></p>
+              <p><span>Fruit Punch</span><strong>9</strong></p>
+              <p><span>Soft Drinks</span><strong>4</strong></p>
+              <p><span>Red Bull</span><strong>7</strong></p>
+              <p><span>Perrier</span><strong>6</strong></p>
+              <p><span>Espresso</span><strong>3</strong></p>
+              <p><span>Tea</span><strong>7</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="spirit">
+            <h3>Whisky</h3>
+            <div class="price-list">
+              <p><span>Singleton 15</span><strong>14 / 320</strong></p>
+              <p><span>Monkey Shoulder</span><strong>7 / 160</strong></p>
+              <p><span>Macallan 18</span><strong>715</strong></p>
+              <p><span>Macallan 15</span><strong>21 / 540</strong></p>
+              <p><span>Japanese Tanjaku</span><strong>8</strong></p>
+              <p><span>Jameson Black Barrel</span><strong>6 / 150</strong></p>
+              <p><span>Glenfiddich Grand Couronne 26</span><strong>1,300</strong></p>
+              <p><span>Glenfiddich 23</span><strong>850</strong></p>
+              <p><span>Glenfiddich 21</span><strong>650</strong></p>
+              <p><span>Glenfiddich 18</span><strong>390</strong></p>
+              <p><span>Glenfiddich 15</span><strong>12 / 250</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="spirit">
+            <h3>Cognac, Tequila, Gin &amp; Vodka</h3>
+            <div class="price-list">
+              <p><span>Remy Martin VSOP</span><strong>9 / 200</strong></p>
+              <p><span>Remy Martin XO</span><strong>750</strong></p>
+              <p><span>Hennessy VSOP</span><strong>275</strong></p>
+              <p><span>Martell VS</span><strong>7 / 160</strong></p>
+              <p><span>Martell Blue Swift</span><strong>245</strong></p>
+              <p><span>Patron Silver</span><strong>7 / 170</strong></p>
+              <p><span>Patron Reposado</span><strong>8 / 210</strong></p>
+              <p><span>Clase Azul Reposado</span><strong>30 / 650</strong></p>
+              <p><span>Casamigos Reposado</span><strong>320</strong></p>
+              <p><span>Don Julio 1942</span><strong>630</strong></p>
+              <p><span>Hendrick's</span><strong>6 / 160</strong></p>
+              <p><span>Japanese Gin Etsu</span><strong>8</strong></p>
+              <p><span>Grey Goose</span><strong>7 / 150</strong></p>
+              <p><span>Belvedere</span><strong>8 / 180</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="wine">
+            <h3>Red &amp; White Wine</h3>
+            <div class="price-list">
+              <p><span>Chateau Vartely Merlot / Cabernet</span><strong>95</strong></p>
+              <p><span>La Fiole de Pape</span><strong>215</strong></p>
+              <p><span>Villa Antinori Toscana Rosso</span><strong>195</strong></p>
+              <p><span>Santa Rita Reserve Malbec</span><strong>82</strong></p>
+              <p><span>Ermelinda Sand Stone Shiraz</span><strong>110</strong></p>
+              <p><span>Cloudy Bay Pinot Noir</span><strong>244</strong></p>
+              <p><span>Diemersdal Pinotage</span><strong>180</strong></p>
+              <p><span>Villa Antinori Toscana Bianco</span><strong>195</strong></p>
+              <p><span>Georges Duboeuf Chardonnay</span><strong>96</strong></p>
+              <p><span>Diemersdal Sauvignon Blanc Reserve</span><strong>175</strong></p>
+              <p><span>Cloudy Bay Chardonnay</span><strong>216</strong></p>
+              <p><span>Chablis Prosper Maufoux</span><strong>185</strong></p>
+            </div>
+          </section>
+
+          <section class="menu-category reveal" data-menu-category="wine">
+            <h3>Champagne, Shisha &amp; Beer</h3>
+            <div class="price-list">
+              <p><span>Dom Perignon Rose</span><strong>1,300</strong></p>
+              <p><span>Laurent-Perrier Cuvee Rose</span><strong>385</strong></p>
+              <p><span>Moet Brut</span><strong>290</strong></p>
+              <p><span>Moet Rose</span><strong>340</strong></p>
+              <p><span>Veuve Clicquot Brut</span><strong>310</strong></p>
+              <p><span>Martini Prosecco Brut</span><strong>12 / 88</strong></p>
+              <p><span>Shisha</span><strong>20</strong></p>
+              <p><span>Shisha Premium</span><strong>25</strong></p>
+              <p><span>Heineken Draught</span><strong>7</strong></p>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Marks at the Park</strong>
+        <p>163 Adetokunbo Ademola Crescent, Wuse II, FCT, Abuja, Nigeria</p>
+      </div>
+      <div>
+        <a href="menu.html">Food</a>
+        <a href="reserve.html">Reserve</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

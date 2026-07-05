@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reserve a table at Marks at the Park in Wuse II, Abuja." />
+    <title>Reserve | Marks at the Park</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span>Reserve</span>
+    </div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="Marks at the Park home">
+        <span class="brand-symbol">M</span>
+        <span>Marks at the Park</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="menu.html">Food</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="index.html#experiences">Experiences</a>
+        <a class="is-active" href="reserve.html">Reserve</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation" data-mobile-nav>
+      <a href="menu.html">Food</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="index.html#experiences">Experiences</a>
+      <a href="reserve.html">Reserve</a>
+    </nav>
+
+    <main>
+      <section class="reserve-page" aria-labelledby="reserve-page-title">
+        <div class="reserve-page-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=84"
+            alt="Restaurant table set for dinner"
+          />
+        </div>
+
+        <div class="reserve-page-panel reveal">
+          <p class="eyebrow">Reservations</p>
+          <h1 id="reserve-page-title">Book a table</h1>
+          <p>
+            Open Monday to Sunday from 12 noon. Send your reservation request directly to WhatsApp.
+          </p>
+
+          <form class="reserve-form page-form" data-reservation-form>
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" autocomplete="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Date</span>
+              <input name="date" type="date" required />
+            </label>
+            <label>
+              <span>Time</span>
+              <select name="time" required>
+                <option value="">Select</option>
+                <option>12:00 PM</option>
+                <option>2:00 PM</option>
+                <option>5:00 PM</option>
+                <option>7:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </label>
+            <label>
+              <span>Guests</span>
+              <input name="guests" type="number" min="1" max="20" value="2" required />
+            </label>
+            <button class="button light" type="submit">Reserve on WhatsApp</button>
+          </form>
+
+          <div class="reservation-details">
+            <article>
+              <span>Location</span>
+              <strong>163 Adetokunbo Ademola Crescent, Wuse II, Abuja</strong>
+            </article>
+            <article>
+              <span>Contact</span>
+              <strong>+234 907 777 1176</strong>
+            </article>
+            <article>
+              <span>Email</span>
+              <strong>marksattheparkng@gmail.com</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Marks at the Park</strong>
+        <p>163 Adetokunbo Ademola Crescent, Wuse II, FCT, Abuja, Nigeria</p>
+      </div>
+      <div>
+        <a href="menu.html">Food</a>
+        <a href="drinks.html">Drinks</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
